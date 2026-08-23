@@ -1,0 +1,1078 @@
+/* =========================================
+   NovaTools - PDF Compressor
+   Professional Dark Glassmorphism CSS
+========================================= */
+
+
+/* =========================================
+   RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   BODY
+========================================= */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    min-height: 100vh;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            rgba(0, 207, 255, 0.13),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at bottom right,
+            rgba(0, 100, 255, 0.12),
+            transparent 35%
+        ),
+        #061426;
+
+    color: white;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   MAIN PAGE
+========================================= */
+
+.tool-page {
+    width: 100%;
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    padding: 25px 20px 0;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.tool-header {
+    text-align: center;
+
+    padding: 15px 10px 35px;
+}
+
+
+/* Tool Icon */
+
+.tool-icon {
+    width: 75px;
+    height: 75px;
+
+    margin: 0 auto 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 20px;
+
+    font-size: 38px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(0, 207, 255, 0.18),
+            rgba(0, 120, 255, 0.08)
+        );
+
+    border: 1px solid rgba(0, 207, 255, 0.35);
+
+    box-shadow:
+        0 10px 35px rgba(0, 207, 255, 0.12);
+}
+
+
+/* Heading */
+
+.tool-header h1 {
+    font-size: clamp(32px, 5vw, 48px);
+
+    margin-bottom: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: -1px;
+}
+
+
+/* Subtitle */
+
+.tool-header p {
+    max-width: 680px;
+
+    margin: 0 auto;
+
+    color: #a9bfd1;
+
+    font-size: 16px;
+}
+
+
+/* =========================================
+   MAIN COMPRESSOR
+========================================= */
+
+.compressor-box {
+    width: 100%;
+
+    max-width: 850px;
+
+    margin: 0 auto;
+
+    padding: 35px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(20, 55, 90, 0.88),
+            rgba(8, 30, 52, 0.88)
+        );
+
+    border: 1px solid rgba(0, 207, 255, 0.25);
+
+    border-radius: 24px;
+
+    box-shadow:
+        0 25px 70px rgba(0, 0, 0, 0.35),
+        inset 0 1px 0 rgba(255, 255, 255, 0.04);
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+}
+
+
+/* =========================================
+   UPLOAD AREA
+========================================= */
+
+.upload-area {
+    width: 100%;
+
+    padding: 55px 25px;
+
+    text-align: center;
+
+    border: 2px dashed rgba(0, 207, 255, 0.55);
+
+    border-radius: 20px;
+
+    background:
+        rgba(0, 207, 255, 0.035);
+
+    cursor: pointer;
+
+    transition:
+        background 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+.upload-area:hover {
+    background:
+        rgba(0, 207, 255, 0.08);
+
+    border-color: #00cfff;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 15px 40px rgba(0, 207, 255, 0.10);
+}
+
+
+/* Drag Active */
+
+.upload-area.dragover {
+    background:
+        rgba(0, 207, 255, 0.10);
+
+    border-color: #00cfff;
+
+    box-shadow:
+        0 0 30px rgba(0, 207, 255, 0.15);
+}
+
+
+/* Upload Icon */
+
+.upload-icon {
+    width: 70px;
+    height: 70px;
+
+    margin: 0 auto 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 18px;
+
+    font-size: 34px;
+
+    background:
+        rgba(0, 207, 255, 0.10);
+
+    border: 1px solid rgba(0, 207, 255, 0.25);
+}
+
+
+/* Upload Heading */
+
+.upload-area h2 {
+    font-size: 24px;
+
+    margin-bottom: 7px;
+}
+
+
+/* Upload Text */
+
+.upload-area p {
+    color: #a9bfd1;
+
+    margin-bottom: 15px;
+}
+
+
+/* Upload Button */
+
+.upload-btn {
+    display: inline-block;
+
+    padding: 11px 22px;
+
+    border-radius: 10px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #00cfff,
+            #008cff
+        );
+
+    color: #001522;
+
+    font-size: 14px;
+
+    font-weight: 800;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 10px 25px rgba(0, 174, 255, 0.18);
+
+    transition: 0.25s ease;
+}
+
+
+.upload-btn:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 15px 35px rgba(0, 174, 255, 0.30);
+}
+
+
+/* Upload Hint */
+
+.upload-area small {
+    display: block;
+
+    margin-top: 15px;
+
+    color: #71899b;
+
+    font-size: 12px;
+}
+
+
+/* =========================================
+   FILE INFORMATION
+========================================= */
+
+.file-info {
+    display: none;
+
+    align-items: center;
+
+    gap: 14px;
+
+    margin-top: 25px;
+
+    padding: 16px;
+
+    border-radius: 15px;
+
+    background:
+        rgba(0, 0, 0, 0.14);
+
+    border: 1px solid rgba(0, 207, 255, 0.14);
+}
+
+
+/* PDF Icon */
+
+.file-icon {
+    width: 50px;
+    height: 50px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 13px;
+
+    background:
+        rgba(0, 207, 255, 0.10);
+
+    border: 1px solid rgba(0, 207, 255, 0.22);
+
+    font-size: 25px;
+}
+
+
+/* File Details */
+
+.file-details {
+    flex: 1;
+
+    min-width: 0;
+}
+
+
+.file-details h3 {
+    font-size: 15px;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+}
+
+
+.file-details p {
+    color: #8199aa;
+
+    font-size: 13px;
+}
+
+
+/* Remove Button */
+
+.remove-btn {
+    width: 36px;
+    height: 36px;
+
+    flex-shrink: 0;
+
+    border-radius: 9px;
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+
+    background:
+        rgba(255, 255, 255, 0.05);
+
+    color: #a9bfd1;
+
+    cursor: pointer;
+
+    transition: 0.25s ease;
+}
+
+
+.remove-btn:hover {
+    color: #ff6b6b;
+
+    background:
+        rgba(255, 70, 70, 0.08);
+
+    border-color:
+        rgba(255, 70, 70, 0.25);
+}
+
+
+/* =========================================
+   COMPRESSION OPTIONS
+========================================= */
+
+.compression-options {
+    margin-top: 30px;
+
+    padding: 22px;
+
+    border-radius: 18px;
+
+    background:
+        rgba(0, 0, 0, 0.14);
+
+    border: 1px solid rgba(0, 207, 255, 0.12);
+}
+
+
+.compression-options h3 {
+    font-size: 18px;
+
+    margin-bottom: 18px;
+}
+
+
+/* Cards */
+
+.compression-cards {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 12px;
+}
+
+
+.compression-card {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 15px;
+
+    border-radius: 12px;
+
+    border: 1px solid rgba(0, 207, 255, 0.15);
+
+    background:
+        rgba(0, 207, 255, 0.035);
+
+    cursor: pointer;
+
+    transition: 0.25s ease;
+}
+
+
+.compression-card:hover {
+    border-color: rgba(0, 207, 255, 0.45);
+
+    background:
+        rgba(0, 207, 255, 0.08);
+
+    transform: translateY(-2px);
+}
+
+
+.compression-card input {
+    accent-color: #00cfff;
+}
+
+
+.compression-card strong {
+    display: block;
+
+    font-size: 14px;
+}
+
+
+.compression-card small {
+    display: block;
+
+    color: #71899b;
+
+    font-size: 11px;
+}
+
+
+/* =========================================
+   COMPRESS BUTTON
+========================================= */
+
+.compress-btn {
+    width: 100%;
+
+    min-height: 52px;
+
+    margin-top: 25px;
+
+    border: none;
+
+    border-radius: 13px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #00cfff,
+            #008cff
+        );
+
+    color: #001522;
+
+    font-size: 15px;
+
+    font-weight: 800;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 10px 25px rgba(0, 174, 255, 0.20);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        opacity 0.25s ease;
+}
+
+
+.compress-btn:hover:not(:disabled) {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 15px 35px rgba(0, 174, 255, 0.30);
+}
+
+
+.compress-btn:disabled {
+    opacity: 0.45;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================================
+   PROGRESS
+========================================= */
+
+.progress-section {
+    display: none;
+
+    margin-top: 25px;
+
+    padding: 20px;
+
+    border-radius: 15px;
+
+    background:
+        rgba(0, 0, 0, 0.14);
+
+    border: 1px solid rgba(0, 207, 255, 0.12);
+}
+
+
+.progress-text {
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-bottom: 9px;
+
+    color: #a9bfd1;
+
+    font-size: 13px;
+}
+
+
+#progressPercent {
+    color: #00cfff;
+
+    font-weight: 800;
+}
+
+
+.progress-bar {
+    width: 100%;
+
+    height: 9px;
+
+    overflow: hidden;
+
+    border-radius: 20px;
+
+    background:
+        rgba(255, 255, 255, 0.07);
+}
+
+
+.progress-fill {
+    width: 0%;
+
+    height: 100%;
+
+    border-radius: inherit;
+
+    background:
+        linear-gradient(
+            90deg,
+            #00cfff,
+            #008cff
+        );
+
+    box-shadow:
+        0 0 15px rgba(0, 207, 255, 0.35);
+
+    transition: width 0.3s ease;
+}
+
+
+/* =========================================
+   RESULT
+========================================= */
+
+.result-box {
+    display: none;
+
+    margin-top: 30px;
+
+    padding: 28px;
+
+    text-align: center;
+
+    border-radius: 18px;
+
+    background:
+        rgba(34, 197, 94, 0.045);
+
+    border:
+        1px solid rgba(34, 197, 94, 0.18);
+}
+
+
+/* Success Icon */
+
+.success-icon {
+    width: 58px;
+    height: 58px;
+
+    margin: 0 auto 15px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background:
+        rgba(34, 197, 94, 0.12);
+
+    border:
+        1px solid rgba(34, 197, 94, 0.30);
+
+    color: #22c55e;
+
+    font-size: 27px;
+
+    font-weight: 900;
+}
+
+
+.result-box h2 {
+    font-size: 21px;
+
+    margin-bottom: 25px;
+}
+
+
+/* Size Comparison */
+
+.size-comparison {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 25px;
+
+    margin-bottom: 15px;
+}
+
+
+.size-comparison div:not(.arrow) {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 3px;
+}
+
+
+.size-comparison span {
+    color: #8199aa;
+
+    font-size: 12px;
+}
+
+
+.size-comparison strong {
+    color: #00cfff;
+
+    font-size: 18px;
+}
+
+
+.size-comparison div:last-child strong {
+    color: #22c55e;
+}
+
+
+.arrow {
+    color: #00cfff;
+
+    font-size: 23px;
+}
+
+
+#reductionText {
+    color: #7fb794;
+
+    font-size: 13px;
+
+    margin-bottom: 22px;
+}
+
+
+/* =========================================
+   DOWNLOAD
+========================================= */
+
+.download-btn {
+    padding: 13px 24px;
+
+    border: none;
+
+    border-radius: 11px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #22c55e,
+            #16a34a
+        );
+
+    color: white;
+
+    font-size: 14px;
+
+    font-weight: 800;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 10px 25px rgba(34, 197, 94, 0.16);
+
+    transition: 0.25s ease;
+}
+
+
+.download-btn:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 15px 35px rgba(34, 197, 94, 0.25);
+}
+
+
+/* =========================================
+   HOW TO USE
+========================================= */
+
+.tool-info {
+    max-width: 850px;
+
+    margin: 55px auto 0;
+}
+
+
+.tool-info h2 {
+    text-align: center;
+
+    font-size: 27px;
+
+    margin-bottom: 25px;
+}
+
+
+.steps {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 15px;
+}
+
+
+.step {
+    padding: 21px;
+
+    border-radius: 17px;
+
+    background:
+        rgba(20, 55, 90, 0.55);
+
+    border:
+        1px solid rgba(0, 207, 255, 0.13);
+
+    transition: 0.3s ease;
+}
+
+
+.step:hover {
+    transform: translateY(-4px);
+
+    border-color:
+        rgba(0, 207, 255, 0.35);
+
+    background:
+        rgba(20, 55, 90, 0.75);
+}
+
+
+.step > span {
+    width: 36px;
+    height: 36px;
+
+    margin-bottom: 12px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background:
+        linear-gradient(
+            135deg,
+            #00cfff,
+            #008cff
+        );
+
+    color: #001522;
+
+    font-weight: 900;
+}
+
+
+.step h3 {
+    font-size: 15px;
+
+    margin-bottom: 5px;
+}
+
+
+.step p {
+    color: #9bb1c2;
+
+    font-size: 12px;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer {
+    width: 100%;
+
+    margin-top: 60px;
+
+    padding: 30px 20px;
+
+    text-align: center;
+
+    border-top:
+        1px solid rgba(0, 207, 255, 0.18);
+
+    background:
+        rgba(3, 18, 35, 0.45);
+
+    color: #71899b;
+
+    font-size: 12px;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .tool-page {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .compressor-box {
+        padding: 28px;
+    }
+
+    .steps {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .tool-page {
+        padding: 15px 12px 0;
+    }
+
+
+    .tool-header {
+        padding-top: 5px;
+
+        padding-bottom: 25px;
+    }
+
+
+    .tool-icon {
+        width: 65px;
+        height: 65px;
+
+        font-size: 31px;
+
+        border-radius: 17px;
+    }
+
+
+    .tool-header h1 {
+        font-size: 32px;
+    }
+
+
+    .tool-header p {
+        font-size: 14px;
+    }
+
+
+    .compressor-box {
+        padding: 20px 15px;
+
+        border-radius: 20px;
+    }
+
+
+    .upload-area {
+        padding: 40px 15px;
+
+        border-radius: 17px;
+    }
+
+
+    .upload-icon {
+        width: 60px;
+        height: 60px;
+
+        font-size: 29px;
+    }
+
+
+    .upload-area h2 {
+        font-size: 21px;
+    }
+
+
+    .upload-area p {
+        font-size: 13px;
+    }
+
+
+    .compression-options {
+        padding: 18px 15px;
+    }
+
+
+    .compression-cards {
+        grid-template-columns: 1fr;
+    }
+
+
+    .file-info {
+        padding: 13px;
+    }
+
+
+    .size-comparison {
+        gap: 12px;
+    }
+
+
+    .size-comparison strong {
+        font-size: 15px;
+    }
+
+
+    .steps {
+        grid-template-columns: 1fr;
+    }
+
+
+    .tool-info {
+        margin-top: 40px;
+    }
+
+
+    .tool-info h2 {
+        font-size: 23px;
+    }
+
+
+    .footer {
+        margin-top: 40px;
+
+        padding: 25px 15px;
+    }
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .tool-header h1 {
+        font-size: 28px;
+    }
+
+
+    .compressor-box {
+        padding: 17px 12px;
+    }
+
+
+    .upload-area {
+        padding: 35px 12px;
+    }
+
+
+    .result-box {
+        padding: 22px 12px;
+    }
+}

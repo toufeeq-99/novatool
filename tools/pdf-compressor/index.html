@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PDF Compressor - NovaTools</title>
+
+    <meta name="description"
+          content="Compress PDF files quickly and easily with NovaTools PDF Compressor.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="navbar">
+        <div class="logo">
+            Nova<span>Tools</span>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="tools.html">Tools</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+
+
+    <!-- Main Tool -->
+    <main class="tool-page">
+
+        <section class="tool-header">
+
+            <div class="tool-icon">
+                📄
+            </div>
+
+            <h1>PDF Compressor</h1>
+
+            <p>
+                Compress your PDF files and reduce their size
+                without complicated steps.
+            </p>
+
+        </section>
+
+
+        <!-- Compressor Box -->
+        <section class="compressor-box">
+
+            <!-- Upload Area -->
+            <div class="upload-area" id="uploadArea">
+
+                <div class="upload-icon">
+                    📤
+                </div>
+
+                <h2>Upload Your PDF</h2>
+
+                <p>
+                    Drag & drop your PDF here
+                    <br>
+                    or
+                </p>
+
+                <label for="pdfInput" class="upload-btn">
+                    Choose PDF
+                </label>
+
+                <input
+                    type="file"
+                    id="pdfInput"
+                    accept=".pdf,application/pdf"
+                    hidden
+                >
+
+                <small>
+                    Maximum file size: 50 MB
+                </small>
+
+            </div>
+
+
+            <!-- Selected File -->
+            <div class="file-info" id="fileInfo">
+
+                <div class="file-icon">
+                    📄
+                </div>
+
+                <div class="file-details">
+                    <h3 id="fileName">No file selected</h3>
+
+                    <p id="fileSize">
+                        0 MB
+                    </p>
+                </div>
+
+                <button id="removeFile" class="remove-btn">
+                    ✕
+                </button>
+
+            </div>
+
+
+            <!-- Compression Options -->
+            <div class="compression-options">
+
+                <h3>Compression Level</h3>
+
+                <div class="compression-cards">
+
+                    <label class="compression-card">
+
+                        <input
+                            type="radio"
+                            name="compression"
+                            value="low"
+                            checked
+                        >
+
+                        <span>
+                            <strong>Low</strong>
+                            <small>Better Quality</small>
+                        </span>
+
+                    </label>
+
+
+                    <label class="compression-card">
+
+                        <input
+                            type="radio"
+                            name="compression"
+                            value="medium"
+                        >
+
+                        <span>
+                            <strong>Medium</strong>
+                            <small>Recommended</small>
+                        </span>
+
+                    </label>
+
+
+                    <label class="compression-card">
+
+                        <input
+                            type="radio"
+                            name="compression"
+                            value="high"
+                        >
+
+                        <span>
+                            <strong>High</strong>
+                            <small>Smaller Size</small>
+                        </span>
+
+                    </label>
+
+                </div>
+
+            </div>
+
+
+            <!-- Compress Button -->
+            <button
+                id="compressBtn"
+                class="compress-btn"
+                disabled
+            >
+                Compress PDF
+            </button>
+
+
+            <!-- Progress -->
+            <div class="progress-section" id="progressSection">
+
+                <div class="progress-text">
+                    <span>Compressing PDF...</span>
+                    <span id="progressPercent">0%</span>
+                </div>
+
+                <div class="progress-bar">
+                    <div
+                        class="progress-fill"
+                        id="progressFill">
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- Result -->
+            <div class="result-box" id="resultBox">
+
+                <div class="success-icon">
+                    ✓
+                </div>
+
+                <h2>PDF Compressed Successfully!</h2>
+
+                <div class="size-comparison">
+
+                    <div>
+                        <span>Original Size</span>
+                        <strong id="originalSize">
+                            0 MB
+                        </strong>
+                    </div>
+
+                    <div class="arrow">
+                        →
+                    </div>
+
+                    <div>
+                        <span>Compressed Size</span>
+                        <strong id="compressedSize">
+                            0 MB
+                        </strong>
+                    </div>
+
+                </div>
+
+                <p id="reductionText">
+                    Your PDF size has been reduced.
+                </p>
+
+                <button
+                    id="downloadBtn"
+                    class="download-btn">
+                    ⬇ Download Compressed PDF
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Information -->
+        <section class="tool-info">
+
+            <h2>How to Compress a PDF?</h2>
+
+            <div class="steps">
+
+                <div class="step">
+                    <span>1</span>
+                    <h3>Upload PDF</h3>
+                    <p>
+                        Select the PDF file you want to compress.
+                    </p>
+                </div>
+
+                <div class="step">
+                    <span>2</span>
+                    <h3>Choose Compression</h3>
+                    <p>
+                        Select Low, Medium or High compression.
+                    </p>
+                </div>
+
+                <div class="step">
+                    <span>3</span>
+                    <h3>Compress</h3>
+                    <p>
+                        Click the Compress PDF button.
+                    </p>
+                </div>
+
+                <div class="step">
+                    <span>4</span>
+                    <h3>Download</h3>
+                    <p>
+                        Download your compressed PDF file.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <p>
+            © 2026 NovaTools. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.4.168/pdf.min.mjs" type="module"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

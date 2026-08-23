@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PDF Merge - NovaTools</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="page">
+
+        <!-- Header -->
+        <header class="tool-header">
+
+
+            <div class="tool-icon">
+                📄
+            </div>
+
+            <h1>
+                PDF <span>Merge</span>
+            </h1>
+
+            <p>
+                Combine multiple PDF files into one document quickly and easily.
+            </p>
+
+        </header>
+
+
+        <!-- Main Tool -->
+        <section class="tool-container">
+
+            <!-- Upload Area -->
+            <label class="upload-area" for="pdfFiles">
+
+                <div class="upload-icon">
+                    📁
+                </div>
+
+                <h2>
+                    Select PDF Files
+                </h2>
+
+                <p>
+                    Click here to choose multiple PDF files
+                </p>
+
+                <span class="upload-hint">
+                    PDF files only
+                </span>
+
+            </label>
+
+
+            <input
+                type="file"
+                id="pdfFiles"
+                accept=".pdf,application/pdf"
+                multiple
+            >
+
+
+            <!-- Selected Files -->
+            <div class="files-section">
+
+                <div class="section-title">
+                    <h3>Selected Files</h3>
+
+                    <span id="fileCount">
+                        0 files
+                    </span>
+                </div>
+
+                <div id="fileList" class="file-list">
+
+                    <div class="empty-state">
+                        <span>📄</span>
+                        <p>No PDF files selected yet.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Buttons -->
+            <div class="action-buttons">
+
+                <button
+                    id="mergeBtn"
+                    class="primary-btn"
+                    disabled
+                >
+                    🔗 Merge PDFs
+                </button>
+
+                <button
+                    id="clearBtn"
+                    class="secondary-btn"
+                >
+                    🗑 Clear
+                </button>
+
+            </div>
+
+
+            <!-- Status -->
+            <div
+                id="status"
+                class="status"
+            ></div>
+
+        </section>
+
+
+        <!-- Information -->
+        <section class="info-section">
+
+            <h2>
+                How to Merge PDF Files?
+            </h2>
+
+            <div class="steps">
+
+                <div class="step">
+                    <span>1</span>
+                    <div>
+                        <h3>Select PDFs</h3>
+                        <p>Choose two or more PDF files.</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <span>2</span>
+                    <div>
+                        <h3>Merge Files</h3>
+                        <p>Click the Merge PDFs button.</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <span>3</span>
+                    <div>
+                        <h3>Download</h3>
+                        <p>Your merged PDF will download automatically.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Privacy -->
+        <div class="privacy-note">
+
+            🔒
+            <span>
+                Your files are processed in your browser and are not uploaded to a server.
+            </span>
+
+        </div>
+
+
+        <!-- Footer -->
+        <footer class="tool-footer">
+             
+            <a href="../../index.html" class="back-btn">
+                ← Back to NovaTools
+            </a>
+            <p>
+                © 2026 NovaTools. All rights reserved.
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <!-- PDF-LIB -->
+    <script src="https://unpkg.com/pdf-lib/dist/pdf-lib.min.js"></script>
+
+    <!-- Our JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

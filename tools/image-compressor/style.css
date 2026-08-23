@@ -1,0 +1,992 @@
+/* =========================================
+   NovaTools - Image Compressor
+   Professional Responsive CSS
+========================================= */
+
+
+/* =========================================
+   RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   BODY
+========================================= */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    min-height: 100vh;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            rgba(0, 207, 255, 0.13),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at bottom right,
+            rgba(0, 100, 255, 0.12),
+            transparent 35%
+        ),
+        #061426;
+
+    color: white;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   PAGE
+========================================= */
+
+.page {
+    width: 100%;
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    padding: 25px 20px 0;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.tool-header {
+    text-align: center;
+
+    padding: 15px 10px 35px;
+}
+
+
+/* Back Button */
+
+.back-btn {
+    display: inline-block;
+
+    color: #00cfff;
+
+    text-decoration: none;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    margin-bottom: 25px;
+
+    transition: 0.3s ease;
+}
+
+.back-btn:hover {
+    color: white;
+
+    transform: translateX(-4px);
+}
+
+
+/* Tool Icon */
+
+.tool-header .tool-icon {
+    width: 75px;
+    height: 75px;
+
+    margin: 0 auto 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 20px;
+
+    font-size: 38px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(0, 207, 255, 0.18),
+            rgba(0, 120, 255, 0.08)
+        );
+
+    border: 1px solid rgba(0, 207, 255, 0.35);
+
+    box-shadow:
+        0 10px 35px rgba(0, 207, 255, 0.12);
+}
+
+
+/* Heading */
+
+.tool-header h1 {
+    font-size: clamp(32px, 5vw, 48px);
+
+    margin-bottom: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: -1px;
+}
+
+.tool-header h1 span {
+    color: #00cfff;
+}
+
+
+/* Subtitle */
+
+.tool-header > p {
+    max-width: 650px;
+
+    margin: 0 auto;
+
+    color: #a9bfd1;
+
+    font-size: 16px;
+}
+
+
+/* =========================================
+   MAIN TOOL CONTAINER
+========================================= */
+
+.tool-container {
+    width: 100%;
+
+    max-width: 850px;
+
+    margin: 0 auto;
+
+    padding: 35px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(20, 55, 90, 0.88),
+            rgba(8, 30, 52, 0.88)
+        );
+
+    border: 1px solid rgba(0, 207, 255, 0.25);
+
+    border-radius: 24px;
+
+    box-shadow:
+        0 25px 70px rgba(0, 0, 0, 0.35),
+        inset 0 1px 0 rgba(255, 255, 255, 0.04);
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+}
+
+
+/* =========================================
+   UPLOAD AREA
+========================================= */
+
+.upload-area {
+    display: block;
+
+    width: 100%;
+
+    padding: 55px 25px;
+
+    text-align: center;
+
+    border: 2px dashed rgba(0, 207, 255, 0.55);
+
+    border-radius: 20px;
+
+    background:
+        rgba(0, 207, 255, 0.035);
+
+    cursor: pointer;
+
+    transition:
+        background 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.upload-area:hover {
+    background:
+        rgba(0, 207, 255, 0.08);
+
+    border-color: #00cfff;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 15px 40px rgba(0, 207, 255, 0.10);
+}
+
+
+/* Upload Icon */
+
+.upload-icon {
+    width: 70px;
+    height: 70px;
+
+    margin: 0 auto 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 18px;
+
+    font-size: 34px;
+
+    background:
+        rgba(0, 207, 255, 0.10);
+
+    border: 1px solid rgba(0, 207, 255, 0.25);
+}
+
+
+/* Upload Heading */
+
+.upload-area h2 {
+    font-size: 24px;
+
+    margin-bottom: 7px;
+}
+
+
+/* Upload Text */
+
+.upload-area p {
+    color: #a9bfd1;
+
+    margin-bottom: 12px;
+}
+
+
+/* Upload Hint */
+
+.upload-hint {
+    display: inline-block;
+
+    padding: 7px 14px;
+
+    border-radius: 20px;
+
+    background:
+        rgba(0, 207, 255, 0.10);
+
+    color: #00cfff;
+
+    font-size: 13px;
+
+    font-weight: 700;
+}
+
+
+/* File Input */
+
+#imageFile {
+    display: none;
+}
+
+
+/* =========================================
+   PREVIEW SECTION
+========================================= */
+
+.preview-section,
+.settings-section,
+.result-section {
+    display: none;
+
+    margin-top: 30px;
+
+    padding: 22px;
+
+    border-radius: 18px;
+
+    background:
+        rgba(0, 0, 0, 0.14);
+
+    border: 1px solid rgba(0, 207, 255, 0.12);
+}
+
+
+/* Preview Header */
+
+.preview-header,
+.setting-header {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    margin-bottom: 15px;
+}
+
+.preview-header h3,
+.setting-header h3 {
+    font-size: 18px;
+}
+
+
+/* Size Badge */
+
+#originalSize,
+#qualityValue {
+    padding: 5px 12px;
+
+    border-radius: 20px;
+
+    background:
+        rgba(0, 207, 255, 0.10);
+
+    color: #00cfff;
+
+    font-size: 13px;
+
+    font-weight: 700;
+}
+
+
+/* Preview Box */
+
+.preview-box {
+    width: 100%;
+
+    max-height: 420px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+
+    border-radius: 15px;
+
+    background: #071827;
+
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+
+/* Preview Image */
+
+#previewImage {
+    display: block;
+
+    max-width: 100%;
+
+    max-height: 400px;
+
+    width: auto;
+    height: auto;
+
+    object-fit: contain;
+}
+
+
+/* =========================================
+   COMPRESSION RANGE
+========================================= */
+
+#quality {
+    width: 100%;
+
+    height: 7px;
+
+    appearance: none;
+
+    -webkit-appearance: none;
+
+    border-radius: 10px;
+
+    background:
+        rgba(255, 255, 255, 0.12);
+
+    outline: none;
+
+    cursor: pointer;
+}
+
+
+/* Chrome / Edge / Safari */
+
+#quality::-webkit-slider-thumb {
+    appearance: none;
+
+    -webkit-appearance: none;
+
+    width: 22px;
+    height: 22px;
+
+    border-radius: 50%;
+
+    background: #00cfff;
+
+    border: 3px solid #061426;
+
+    box-shadow:
+        0 0 0 2px #00cfff;
+
+    cursor: pointer;
+}
+
+
+/* Firefox */
+
+#quality::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+
+    border-radius: 50%;
+
+    background: #00cfff;
+
+    border: 3px solid #061426;
+
+    cursor: pointer;
+}
+
+
+/* Range Labels */
+
+.range-labels {
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-top: 10px;
+
+    color: #8198aa;
+
+    font-size: 12px;
+}
+
+
+/* =========================================
+   RESULT SECTION
+========================================= */
+
+.result-section {
+    gap: 12px;
+}
+
+.result-item {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 12px 14px;
+
+    border-radius: 11px;
+
+    background:
+        rgba(255, 255, 255, 0.035);
+}
+
+.result-item span {
+    color: #9bb1c2;
+
+    font-size: 14px;
+}
+
+.result-item strong {
+    color: #00cfff;
+
+    font-size: 14px;
+}
+
+
+/* =========================================
+   ACTION BUTTONS
+========================================= */
+
+.action-buttons {
+    display: flex;
+
+    gap: 12px;
+
+    margin-top: 30px;
+}
+
+
+/* Common Button */
+
+.action-buttons button {
+    flex: 1;
+
+    min-height: 52px;
+
+    border: none;
+
+    border-radius: 13px;
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        opacity 0.25s ease;
+}
+
+
+/* Compress Button */
+
+.primary-btn {
+    background:
+        linear-gradient(
+            135deg,
+            #00cfff,
+            #008cff
+        );
+
+    color: #001522;
+
+    box-shadow:
+        0 10px 25px rgba(0, 174, 255, 0.20);
+}
+
+.primary-btn:hover:not(:disabled) {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 15px 35px rgba(0, 174, 255, 0.30);
+}
+
+
+/* Download Button */
+
+.download-btn {
+    background:
+        linear-gradient(
+            135deg,
+            #22c55e,
+            #16a34a
+        );
+
+    color: white;
+
+    box-shadow:
+        0 10px 25px rgba(34, 197, 94, 0.15);
+}
+
+.download-btn:hover:not(:disabled) {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 15px 35px rgba(34, 197, 94, 0.25);
+}
+
+
+/* Clear Button */
+
+.secondary-btn {
+    background:
+        rgba(255, 255, 255, 0.07);
+
+    color: white;
+
+    border:
+        1px solid rgba(255, 255, 255, 0.10) !important;
+}
+
+.secondary-btn:hover:not(:disabled) {
+    transform: translateY(-3px);
+
+    background:
+        rgba(255, 255, 255, 0.11);
+}
+
+
+/* Disabled */
+
+button:disabled {
+    opacity: 0.45;
+
+    cursor: not-allowed;
+
+    transform: none !important;
+
+    box-shadow: none !important;
+}
+
+
+/* =========================================
+   STATUS
+========================================= */
+
+.status {
+    min-height: 25px;
+
+    margin-top: 20px;
+
+    text-align: center;
+
+    color: #00cfff;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+
+/* =========================================
+   HOW TO USE
+========================================= */
+
+.info-section {
+    max-width: 850px;
+
+    margin: 55px auto 0;
+}
+
+.info-section > h2 {
+    text-align: center;
+
+    font-size: 27px;
+
+    margin-bottom: 25px;
+}
+
+
+/* Steps */
+
+.steps {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 18px;
+}
+
+
+/* Step Card */
+
+.step {
+    display: flex;
+
+    gap: 14px;
+
+    padding: 22px;
+
+    border-radius: 17px;
+
+    background:
+        rgba(20, 55, 90, 0.55);
+
+    border: 1px solid rgba(0, 207, 255, 0.13);
+
+    transition: 0.3s ease;
+}
+
+.step:hover {
+    transform: translateY(-4px);
+
+    border-color:
+        rgba(0, 207, 255, 0.35);
+
+    background:
+        rgba(20, 55, 90, 0.75);
+}
+
+
+/* Step Number */
+
+.step > span {
+    min-width: 34px;
+    height: 34px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background:
+        linear-gradient(
+            135deg,
+            #00cfff,
+            #008cff
+        );
+
+    color: #001522;
+
+    font-weight: 800;
+}
+
+
+/* Step Text */
+
+.step h3 {
+    font-size: 16px;
+
+    margin-bottom: 5px;
+}
+
+.step p {
+    color: #9bb1c2;
+
+    font-size: 13px;
+}
+
+
+/* =========================================
+   PRIVACY
+========================================= */
+
+.privacy-note {
+    max-width: 850px;
+
+    margin: 30px auto 0;
+
+    padding: 15px 18px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 9px;
+
+    text-align: center;
+
+    border-radius: 12px;
+
+    background:
+        rgba(34, 197, 94, 0.06);
+
+    border:
+        1px solid rgba(34, 197, 94, 0.15);
+
+    color: #9eb8a8;
+
+    font-size: 13px;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.tool-footer {
+    width: 100%;
+
+    margin-top: 60px;
+
+    padding: 30px 20px;
+
+    text-align: center;
+
+    border-top:
+        1px solid rgba(0, 207, 255, 0.18);
+
+    background:
+        rgba(3, 18, 35, 0.45);
+}
+
+
+.tool-footer a {
+    display: inline-block;
+
+    color: #00cfff;
+
+    text-decoration: none;
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    margin-bottom: 9px;
+
+    transition: 0.3s ease;
+}
+
+.tool-footer a:hover {
+    color: white;
+
+    transform: translateX(-4px);
+}
+
+
+.tool-footer p {
+    color: #71899b;
+
+    font-size: 12px;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .page {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .tool-container {
+        padding: 28px;
+    }
+
+    .steps {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .page {
+        padding: 15px 12px 0;
+    }
+
+
+    .tool-header {
+        padding-top: 5px;
+        padding-bottom: 25px;
+    }
+
+
+    .tool-header .tool-icon {
+        width: 65px;
+        height: 65px;
+
+        font-size: 31px;
+
+        border-radius: 17px;
+    }
+
+
+    .tool-header h1 {
+        font-size: 32px;
+    }
+
+
+    .tool-header > p {
+        font-size: 14px;
+    }
+
+
+    .tool-container {
+        padding: 20px 15px;
+
+        border-radius: 20px;
+    }
+
+
+    .upload-area {
+        padding: 40px 15px;
+
+        border-radius: 17px;
+    }
+
+
+    .upload-icon {
+        width: 60px;
+        height: 60px;
+
+        font-size: 29px;
+    }
+
+
+    .upload-area h2 {
+        font-size: 21px;
+    }
+
+
+    .upload-area p {
+        font-size: 13px;
+    }
+
+
+    .preview-section,
+    .settings-section,
+    .result-section {
+        padding: 17px;
+    }
+
+
+    .action-buttons {
+        flex-direction: column;
+    }
+
+
+    .action-buttons button {
+        width: 100%;
+    }
+
+
+    .info-section {
+        margin-top: 40px;
+    }
+
+
+    .info-section > h2 {
+        font-size: 23px;
+    }
+
+
+    .step {
+        padding: 17px;
+    }
+
+
+    .privacy-note {
+        font-size: 12px;
+
+        padding: 13px;
+    }
+
+
+    .tool-footer {
+        margin-top: 40px;
+
+        padding: 25px 15px;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .tool-header h1 {
+        font-size: 28px;
+    }
+
+
+    .tool-container {
+        padding: 17px 12px;
+    }
+
+
+    .upload-area {
+        padding: 35px 12px;
+    }
+
+}

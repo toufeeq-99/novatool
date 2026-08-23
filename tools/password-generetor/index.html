@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Password Generator | NovaTools</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Logo -->
+        <div class="logo">🔐</div>
+
+        <h1>Password Generator</h1>
+
+        <p class="subtitle">
+            Create strong, secure and random passwords in one click.
+        </p>
+
+        <!-- Password Display -->
+        <div class="password-box">
+
+            <input
+                type="text"
+                id="password"
+                placeholder="Click Generate Password"
+                readonly
+            >
+
+            <button id="copyBtn" type="button">
+                📋
+            </button>
+
+        </div>
+
+        <!-- Options -->
+        <div class="options">
+
+            <div class="length-header">
+                <span>Password Length</span>
+                <span id="lengthValue">12</span>
+            </div>
+
+            <input
+                type="range"
+                id="length"
+                min="6"
+                max="32"
+                value="12"
+            >
+
+            <div class="checkbox-group">
+
+                <label>
+                    <input
+                        type="checkbox"
+                        id="uppercase"
+                        checked
+                    >
+                    <span>Uppercase Letters</span>
+                </label>
+
+                <label>
+                    <input
+                        type="checkbox"
+                        id="lowercase"
+                        checked
+                    >
+                    <span>Lowercase Letters</span>
+                </label>
+
+                <label>
+                    <input
+                        type="checkbox"
+                        id="numbers"
+                        checked
+                    >
+                    <span>Numbers</span>
+                </label>
+
+                <label>
+                    <input
+                        type="checkbox"
+                        id="symbols"
+                        checked
+                    >
+                    <span>Symbols</span>
+                </label>
+
+            </div>
+
+        </div>
+
+        <!-- Generate Button -->
+        <button id="generateBtn" type="button">
+            ⚡ Generate Password
+        </button>
+
+        <!-- Back Home -->
+        <a class="back-home" href="../../index.html">
+            ← Back to Home
+        </a>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

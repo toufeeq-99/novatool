@@ -1,0 +1,1177 @@
+/* =========================================
+   NovaTools - Image Resizer
+   Professional Responsive CSS
+========================================= */
+
+
+/* =========================================
+   RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   BODY
+========================================= */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    min-height: 100vh;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            rgba(0, 207, 255, 0.13),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at bottom right,
+            rgba(0, 100, 255, 0.12),
+            transparent 35%
+        ),
+        #061426;
+
+    color: white;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   PAGE
+========================================= */
+
+.page {
+    width: 100%;
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    padding: 25px 20px 0;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.tool-header {
+    text-align: center;
+
+    padding: 15px 10px 35px;
+}
+
+
+/* Back Button */
+
+.back-btn {
+    display: inline-block;
+
+    color: #00cfff;
+
+    text-decoration: none;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    margin-bottom: 25px;
+
+    transition: 0.3s ease;
+}
+
+.back-btn:hover {
+    color: white;
+
+    transform: translateX(-4px);
+}
+
+
+/* Tool Icon */
+
+.tool-header .tool-icon {
+    width: 75px;
+    height: 75px;
+
+    margin: 0 auto 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 20px;
+
+    font-size: 38px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(0, 207, 255, 0.18),
+            rgba(0, 120, 255, 0.08)
+        );
+
+    border: 1px solid rgba(0, 207, 255, 0.35);
+
+    box-shadow:
+        0 10px 35px rgba(0, 207, 255, 0.12);
+}
+
+
+/* Heading */
+
+.tool-header h1 {
+    font-size: clamp(32px, 5vw, 48px);
+
+    margin-bottom: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: -1px;
+}
+
+.tool-header h1 span {
+    color: #00cfff;
+}
+
+
+/* Subtitle */
+
+.tool-header > p {
+    max-width: 680px;
+
+    margin: 0 auto;
+
+    color: #a9bfd1;
+
+    font-size: 16px;
+}
+
+
+/* =========================================
+   MAIN TOOL
+========================================= */
+
+.tool-container {
+    width: 100%;
+
+    max-width: 850px;
+
+    margin: 0 auto;
+
+    padding: 35px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(20, 55, 90, 0.88),
+            rgba(8, 30, 52, 0.88)
+        );
+
+    border: 1px solid rgba(0, 207, 255, 0.25);
+
+    border-radius: 24px;
+
+    box-shadow:
+        0 25px 70px rgba(0, 0, 0, 0.35),
+        inset 0 1px 0 rgba(255, 255, 255, 0.04);
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+}
+
+
+/* =========================================
+   UPLOAD AREA
+========================================= */
+
+.upload-area {
+    display: block;
+
+    width: 100%;
+
+    padding: 55px 25px;
+
+    text-align: center;
+
+    border: 2px dashed rgba(0, 207, 255, 0.55);
+
+    border-radius: 20px;
+
+    background:
+        rgba(0, 207, 255, 0.035);
+
+    cursor: pointer;
+
+    transition:
+        background 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.upload-area:hover {
+    background:
+        rgba(0, 207, 255, 0.08);
+
+    border-color: #00cfff;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 15px 40px rgba(0, 207, 255, 0.10);
+}
+
+
+/* Upload Icon */
+
+.upload-icon {
+    width: 70px;
+    height: 70px;
+
+    margin: 0 auto 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 18px;
+
+    font-size: 34px;
+
+    background:
+        rgba(0, 207, 255, 0.10);
+
+    border: 1px solid rgba(0, 207, 255, 0.25);
+}
+
+
+/* Upload Heading */
+
+.upload-area h2 {
+    font-size: 24px;
+
+    margin-bottom: 7px;
+}
+
+
+/* Upload Text */
+
+.upload-area p {
+    color: #a9bfd1;
+
+    margin-bottom: 12px;
+}
+
+
+/* Upload Hint */
+
+.upload-hint {
+    display: inline-block;
+
+    padding: 7px 14px;
+
+    border-radius: 20px;
+
+    background:
+        rgba(0, 207, 255, 0.10);
+
+    color: #00cfff;
+
+    font-size: 13px;
+
+    font-weight: 700;
+}
+
+
+/* File Input */
+
+#imageFile {
+    display: none;
+}
+
+
+/* =========================================
+   COMMON SECTIONS
+========================================= */
+
+.preview-section,
+.settings-section,
+.result-section {
+    display: none;
+
+    margin-top: 30px;
+
+    padding: 22px;
+
+    border-radius: 18px;
+
+    background:
+        rgba(0, 0, 0, 0.14);
+
+    border: 1px solid rgba(0, 207, 255, 0.12);
+}
+
+
+/* =========================================
+   SECTION HEADER
+========================================= */
+
+.section-header {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    margin-bottom: 15px;
+}
+
+.section-header h3,
+.settings-section > h3 {
+    font-size: 18px;
+}
+
+
+/* Dimension Badge */
+
+#originalDimensions {
+    padding: 5px 12px;
+
+    border-radius: 20px;
+
+    background:
+        rgba(0, 207, 255, 0.10);
+
+    color: #00cfff;
+
+    font-size: 13px;
+
+    font-weight: 700;
+}
+
+
+/* =========================================
+   PREVIEW
+========================================= */
+
+.preview-box {
+    width: 100%;
+
+    min-height: 280px;
+
+    max-height: 420px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+
+    padding: 15px;
+
+    border-radius: 15px;
+
+    background: #071827;
+
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+
+#previewImage {
+    display: block;
+
+    max-width: 100%;
+    max-height: 390px;
+
+    width: auto;
+    height: auto;
+
+    object-fit: contain;
+
+    border-radius: 8px;
+}
+
+
+/* =========================================
+   DIMENSION INPUTS
+========================================= */
+
+.settings-section > h3 {
+    margin-bottom: 20px;
+}
+
+
+.dimension-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 18px;
+}
+
+
+.input-group label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: #a9bfd1;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+
+.input-wrapper {
+    display: flex;
+
+    align-items: center;
+
+    overflow: hidden;
+
+    border-radius: 11px;
+
+    background:
+        rgba(255, 255, 255, 0.055);
+
+    border: 1px solid rgba(0, 207, 255, 0.15);
+
+    transition: 0.25s ease;
+}
+
+
+.input-wrapper:focus-within {
+    border-color: #00cfff;
+
+    box-shadow:
+        0 0 0 3px rgba(0, 207, 255, 0.08);
+}
+
+
+.input-wrapper input {
+    width: 100%;
+
+    min-width: 0;
+
+    padding: 14px;
+
+    background: transparent;
+
+    border: none;
+
+    outline: none;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: 600;
+}
+
+
+.input-wrapper input::placeholder {
+    color: #5f7485;
+}
+
+
+.input-wrapper span {
+    padding-right: 14px;
+
+    color: #71899b;
+
+    font-size: 13px;
+
+    font-weight: 700;
+}
+
+
+/* Remove number arrows */
+
+.input-wrapper input::-webkit-inner-spin-button,
+.input-wrapper input::-webkit-outer-spin-button {
+    opacity: 1;
+}
+
+
+/* =========================================
+   ASPECT RATIO
+========================================= */
+
+.ratio-option {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-top: 22px;
+
+    color: #c5d4df;
+
+    font-size: 14px;
+
+    cursor: pointer;
+}
+
+
+.ratio-option input {
+    display: none;
+}
+
+
+.custom-check {
+    width: 20px;
+    height: 20px;
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 6px;
+
+    background:
+        rgba(255, 255, 255, 0.06);
+
+    border: 1px solid rgba(0, 207, 255, 0.35);
+
+    transition: 0.2s ease;
+}
+
+
+.ratio-option input:checked + .custom-check {
+    background: #00cfff;
+
+    border-color: #00cfff;
+}
+
+
+.ratio-option input:checked + .custom-check::after {
+    content: "✓";
+
+    color: #001522;
+
+    font-size: 14px;
+
+    font-weight: 900;
+}
+
+
+/* =========================================
+   PRESETS
+========================================= */
+
+.preset-section {
+    margin-top: 25px;
+}
+
+
+.preset-section h4 {
+    margin-bottom: 12px;
+
+    color: #a9bfd1;
+
+    font-size: 14px;
+}
+
+
+.preset-buttons {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+}
+
+
+.preset-btn {
+    padding: 9px 17px;
+
+    border-radius: 9px;
+
+    border: 1px solid rgba(0, 207, 255, 0.18);
+
+    background:
+        rgba(0, 207, 255, 0.055);
+
+    color: #b9cedc;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.25s ease;
+}
+
+
+.preset-btn:hover {
+    color: #00cfff;
+
+    border-color: #00cfff;
+
+    background:
+        rgba(0, 207, 255, 0.10);
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   RESULT
+========================================= */
+
+.result-section {
+    gap: 12px;
+}
+
+
+.result-item {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 12px 14px;
+
+    border-radius: 11px;
+
+    background:
+        rgba(255, 255, 255, 0.035);
+}
+
+
+.result-item span {
+    color: #9bb1c2;
+
+    font-size: 14px;
+}
+
+
+.result-item strong {
+    color: #00cfff;
+
+    font-size: 14px;
+}
+
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.action-buttons {
+    display: flex;
+
+    gap: 12px;
+
+    margin-top: 30px;
+}
+
+
+.action-buttons button {
+    flex: 1;
+
+    min-height: 52px;
+
+    border: none;
+
+    border-radius: 13px;
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        opacity 0.25s ease;
+}
+
+
+/* Resize */
+
+.primary-btn {
+    background:
+        linear-gradient(
+            135deg,
+            #00cfff,
+            #008cff
+        );
+
+    color: #001522;
+
+    box-shadow:
+        0 10px 25px rgba(0, 174, 255, 0.20);
+}
+
+
+.primary-btn:hover:not(:disabled) {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 15px 35px rgba(0, 174, 255, 0.30);
+}
+
+
+/* Download */
+
+.download-btn {
+    background:
+        linear-gradient(
+            135deg,
+            #22c55e,
+            #16a34a
+        );
+
+    color: white;
+
+    box-shadow:
+        0 10px 25px rgba(34, 197, 94, 0.15);
+}
+
+
+.download-btn:hover:not(:disabled) {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 15px 35px rgba(34, 197, 94, 0.25);
+}
+
+
+/* Clear */
+
+.secondary-btn {
+    background:
+        rgba(255, 255, 255, 0.07);
+
+    color: white;
+
+    border:
+        1px solid rgba(255, 255, 255, 0.10) !important;
+}
+
+
+.secondary-btn:hover:not(:disabled) {
+    transform: translateY(-3px);
+
+    background:
+        rgba(255, 255, 255, 0.11);
+}
+
+
+/* Disabled */
+
+button:disabled {
+    opacity: 0.45;
+
+    cursor: not-allowed;
+
+    transform: none !important;
+
+    box-shadow: none !important;
+}
+
+
+/* =========================================
+   STATUS
+========================================= */
+
+.status {
+    min-height: 25px;
+
+    margin-top: 20px;
+
+    text-align: center;
+
+    color: #00cfff;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+
+/* =========================================
+   HOW TO USE
+========================================= */
+
+.info-section {
+    max-width: 850px;
+
+    margin: 55px auto 0;
+}
+
+
+.info-section > h2 {
+    text-align: center;
+
+    font-size: 27px;
+
+    margin-bottom: 25px;
+}
+
+
+.steps {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 18px;
+}
+
+
+.step {
+    display: flex;
+
+    gap: 14px;
+
+    padding: 22px;
+
+    border-radius: 17px;
+
+    background:
+        rgba(20, 55, 90, 0.55);
+
+    border: 1px solid rgba(0, 207, 255, 0.13);
+
+    transition: 0.3s ease;
+}
+
+
+.step:hover {
+    transform: translateY(-4px);
+
+    border-color:
+        rgba(0, 207, 255, 0.35);
+
+    background:
+        rgba(20, 55, 90, 0.75);
+}
+
+
+.step > span {
+    min-width: 34px;
+    height: 34px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background:
+        linear-gradient(
+            135deg,
+            #00cfff,
+            #008cff
+        );
+
+    color: #001522;
+
+    font-weight: 800;
+}
+
+
+.step h3 {
+    font-size: 16px;
+
+    margin-bottom: 5px;
+}
+
+
+.step p {
+    color: #9bb1c2;
+
+    font-size: 13px;
+}
+
+
+/* =========================================
+   PRIVACY
+========================================= */
+
+.privacy-note {
+    max-width: 850px;
+
+    margin: 30px auto 0;
+
+    padding: 15px 18px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 9px;
+
+    text-align: center;
+
+    border-radius: 12px;
+
+    background:
+        rgba(34, 197, 94, 0.06);
+
+    border:
+        1px solid rgba(34, 197, 94, 0.15);
+
+    color: #9eb8a8;
+
+    font-size: 13px;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.tool-footer {
+    width: 100%;
+
+    margin-top: 60px;
+
+    padding: 30px 20px;
+
+    text-align: center;
+
+    border-top:
+        1px solid rgba(0, 207, 255, 0.18);
+
+    background:
+        rgba(3, 18, 35, 0.45);
+}
+
+
+.tool-footer a {
+    display: inline-block;
+
+    color: #00cfff;
+
+    text-decoration: none;
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    margin-bottom: 9px;
+
+    transition: 0.3s ease;
+}
+
+
+.tool-footer a:hover {
+    color: white;
+
+    transform: translateX(-4px);
+}
+
+
+.tool-footer p {
+    color: #71899b;
+
+    font-size: 12px;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .page {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+
+    .tool-container {
+        padding: 28px;
+    }
+
+
+    .steps {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .page {
+        padding: 15px 12px 0;
+    }
+
+
+    .tool-header {
+        padding-top: 5px;
+        padding-bottom: 25px;
+    }
+
+
+    .tool-header .tool-icon {
+        width: 65px;
+        height: 65px;
+
+        font-size: 31px;
+
+        border-radius: 17px;
+    }
+
+
+    .tool-header h1 {
+        font-size: 32px;
+    }
+
+
+    .tool-header > p {
+        font-size: 14px;
+    }
+
+
+    .tool-container {
+        padding: 20px 15px;
+
+        border-radius: 20px;
+    }
+
+
+    .upload-area {
+        padding: 40px 15px;
+
+        border-radius: 17px;
+    }
+
+
+    .upload-icon {
+        width: 60px;
+        height: 60px;
+
+        font-size: 29px;
+    }
+
+
+    .upload-area h2 {
+        font-size: 21px;
+    }
+
+
+    .upload-area p {
+        font-size: 13px;
+    }
+
+
+    .dimension-grid {
+        grid-template-columns: 1fr;
+
+        gap: 14px;
+    }
+
+
+    .section-header {
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        gap: 8px;
+    }
+
+
+    .preset-buttons {
+        display: grid;
+
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+
+    .preset-btn {
+        width: 100%;
+    }
+
+
+    .action-buttons {
+        flex-direction: column;
+    }
+
+
+    .action-buttons button {
+        width: 100%;
+    }
+
+
+    .info-section {
+        margin-top: 40px;
+    }
+
+
+    .info-section > h2 {
+        font-size: 23px;
+    }
+
+
+    .step {
+        padding: 17px;
+    }
+
+
+    .privacy-note {
+        font-size: 12px;
+
+        padding: 13px;
+    }
+
+
+    .tool-footer {
+        margin-top: 40px;
+
+        padding: 25px 15px;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .tool-header h1 {
+        font-size: 28px;
+    }
+
+
+    .tool-container {
+        padding: 17px 12px;
+    }
+
+
+    .upload-area {
+        padding: 35px 12px;
+    }
+
+
+    .preset-buttons {
+        gap: 7px;
+    }
+
+}

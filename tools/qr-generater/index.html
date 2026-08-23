@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>QR Code Generator | NovaTools</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="page">
+
+        <!-- Header -->
+        <div class="header">
+
+            <div class="icon-box">
+                📱
+            </div>
+
+            <h1>QR Code Generator</h1>
+
+            <p>
+                Create QR codes instantly for any text or URL.
+            </p>
+
+        </div>
+
+
+        <!-- Main Card -->
+        <div class="qr-card">
+
+            <!-- Input -->
+            <div class="input-group">
+
+                <label for="qrText">
+                    Enter Text or URL
+                </label>
+
+                <input
+                    type="text"
+                    id="qrText"
+                    placeholder="https://example.com"
+                    autocomplete="off"
+                >
+
+            </div>
+
+
+            <!-- Generate Button -->
+            <button id="generateBtn" class="generate-btn">
+                ⚡ Generate QR Code
+            </button>
+
+
+            <!-- Loader -->
+            <div id="loader" class="loader"></div>
+
+
+            <!-- QR Result -->
+            <div id="qrBox" class="qr-box">
+
+                <div class="qr-placeholder">
+                    <span>▦</span>
+                    <p>Your QR Code will appear here</p>
+                </div>
+
+            </div>
+
+
+            <!-- Success Message -->
+            <p id="successMsg" class="success-msg"></p>
+
+
+            <!-- Download -->
+            <button id="downloadBtn" class="download-btn">
+                📥 Download QR Code
+            </button>
+
+        </div>
+
+
+        <!-- Back Home -->
+        <a href="../../index.html" class="back-home">
+            ← Back to Home
+        </a>
+
+    </main>
+
+
+    <!-- QR Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+    <!-- Your JavaScript — only ONE time -->
+    <script src="script.js"></script>
+
+</body>
+</html>

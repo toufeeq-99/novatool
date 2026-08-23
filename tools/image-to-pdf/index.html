@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Image to PDF | NovaTools</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+    <div class="page">
+
+
+        <!-- HEADER -->
+
+        <header class="tool-header">
+
+            <a
+                href="../../index.html"
+                class="back-btn"
+            >
+                ← Back to NovaTools
+            </a>
+
+
+            <div class="tool-icon">
+                🖼️
+            </div>
+
+
+            <h1>
+                Image <span>to PDF</span>
+            </h1>
+
+
+            <p>
+                Convert your images into a PDF document quickly and easily.
+            </p>
+
+        </header>
+
+
+
+        <!-- MAIN TOOL -->
+
+        <main class="tool-container">
+
+
+            <!-- UPLOAD -->
+
+            <label
+                class="upload-area"
+                for="imageFiles"
+            >
+
+                <div class="upload-icon">
+                    🖼️
+                </div>
+
+
+                <h2>
+                    Select Images
+                </h2>
+
+
+                <p>
+                    Choose JPG, JPEG or PNG images
+                </p>
+
+
+                <span class="upload-hint">
+                    Click to browse
+                </span>
+
+            </label>
+
+
+            <input
+                type="file"
+                id="imageFiles"
+                accept="image/png,image/jpeg,image/jpg"
+                multiple
+            >
+
+
+
+            <!-- SELECTED FILES -->
+
+            <section class="files-section">
+
+                <div class="section-title">
+
+                    <h3>
+                        Selected Images
+                    </h3>
+
+                    <span id="fileCount">
+                        0 files
+                    </span>
+
+                </div>
+
+
+                <div
+                    id="imageList"
+                    class="image-list"
+                >
+
+                    <div class="empty-state">
+
+                        <span>
+                            🖼️
+                        </span>
+
+                        <p>
+                            No images selected yet.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- ACTION BUTTONS -->
+
+            <div class="action-buttons">
+
+                <button
+                    id="convertBtn"
+                    class="primary-btn"
+                    disabled
+                    type="button"
+                >
+                    📄 Convert to PDF
+                </button>
+
+
+                <button
+                    id="clearBtn"
+                    class="secondary-btn"
+                    type="button"
+                >
+                    🗑 Clear All
+                </button>
+
+            </div>
+
+
+
+            <!-- STATUS -->
+
+            <div
+                id="status"
+                class="status"
+            ></div>
+
+            <div id="downloadArea" class="download-area">
+    <button id="downloadBtn" class="download-btn" type="button">
+        ⬇️ Download PDF
+    </button>
+</div>
+
+
+        </main>
+
+
+
+        <!-- HOW TO USE -->
+
+        <section class="info-section">
+
+            <h2>
+                How to Use
+            </h2>
+
+
+            <div class="steps">
+
+
+                <div class="step">
+
+                    <span>1</span>
+
+                    <div>
+
+                        <h3>
+                            Select Images
+                        </h3>
+
+                        <p>
+                            Choose one or more JPG or PNG images.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="step">
+
+                    <span>2</span>
+
+                    <div>
+
+                        <h3>
+                            Review Images
+                        </h3>
+
+                        <p>
+                            Check the selected images before converting.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="step">
+
+                    <span>3</span>
+
+                    <div>
+
+                        <h3>
+                            Download PDF
+                        </h3>
+
+                        <p>
+                            Click Convert to PDF and download your file.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- PRIVACY -->
+
+        <div class="privacy-note">
+
+            🔒
+            <span>
+                Your images are processed locally in your browser.
+            </span>
+
+        </div>
+
+
+
+        <!-- FOOTER -->
+
+        <footer class="tool-footer">
+
+            <a href="../../index.html">
+                ← Back to NovaTools
+            </a>
+
+            <p>
+                © 2026 NovaTools. All rights reserved.
+            </p>
+
+        </footer>
+
+
+    </div>
+
+
+    <!-- PDF-LIB -->
+
+    <script src="https://unpkg.com/pdf-lib/dist/pdf-lib.min.js"></script>
+
+
+    <!-- OUR JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
